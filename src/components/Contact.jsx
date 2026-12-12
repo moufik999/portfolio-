@@ -180,7 +180,7 @@ export default function Contact() {
             <form onSubmit={sendMsg} className="space-y-4">
               <div>
                 <label className="block text-xs font-semibold dark:text-slate-400 text-slate-600 mb-1.5">Your Name</label>
-                <input type="text" required placeholder="Rifa Nanjiba" className={inputCls} {...field('name')} />
+                <input type="text" required placeholder="Rubina Sultana Ratna" className={inputCls} {...field('name')} />
               </div>
               <div>
                 <label className="block text-xs font-semibold dark:text-slate-400 text-slate-600 mb-1.5">Your Email</label>

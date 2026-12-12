@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
 
           <div className="sm:col-span-2 lg:col-span-1">
-            <p className="text-xl font-extrabold text-white mb-3">Rifa Nanjiba</p>
+            <p className="text-xl font-extrabold text-white mb-3">Rubina Sultana Ratna</p>
             <p className="text-xs text-slate-400 leading-relaxed mb-5">
               Software engineering student at Daffodil International University, building clean and responsive web interfaces from Dhaka.
             </p>
@@ -91,7 +91,7 @@ export default function Footer() {
                 fontWeight: 600,
               }}
             >
-              Rifa Nanjiba
+              Rubina Sultana Ratna
             </span>
             . All rights reserved.
           </p>

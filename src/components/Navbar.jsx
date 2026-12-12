@@ -29,7 +29,7 @@ export default function Navbar({ dark, setDark }) {
         <nav className="rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl shadow-lg shadow-slate-200/60 dark:shadow-black/30 px-5 flex items-center justify-between gap-4" style={{ height: 58 }}>
 
           <a href="#home" className="shrink-0 text-2xl font-extrabold dark:text-white text-slate-900 tracking-tight">
-            Rifa<span className="text-navy-600 dark:text-navy-300">.</span>
+            Rubina<span className="text-navy-600 dark:text-navy-300">.</span>
           </a>
 
           <ul className="hidden md:flex items-center gap-0.5 text-[15px] font-medium">

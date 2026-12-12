@@ -50,7 +50,7 @@ export default function Education() {
                 <div className="w-4 h-4 rounded-full tl-dot navy-grad-bg border-2 border-[#edf2f9] dark:border-[#0b1120]" />
               </div>
               <div className="tl-left card-hover bg-white/95 dark:bg-slate-900/90 rounded-3xl border dark:border-white/8 border-black/7 shadow-sm shadow-slate-200/60 dark:shadow-none p-6 sm:p-8 md:p-9">
-                <span className="inline-block navy-grad-bg text-white text-xs font-bold px-3 py-1 rounded-full mb-4">Ongoing — 2025–2028</span>
+                <span className="inline-block navy-grad-bg text-white text-xs font-bold px-3 py-1 rounded-full mb-4">June 2024 – Present</span>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-3 leading-snug">
                   Bachelor of Science in<br />Software Engineering
                 </h3>
@@ -74,8 +74,8 @@ export default function Education() {
               <div className="hidden md:block" />
               <div className="tl-right card-hover bg-white/95 dark:bg-slate-900/90 rounded-3xl border dark:border-white/8 border-black/7 shadow-sm shadow-slate-200/60 dark:shadow-none p-6 sm:p-8 md:p-9">
                 <div className="flex items-start justify-between gap-3 mb-4">
-                  <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">Completed 2024</span>
-                  <span className="shrink-0 navy-grad-bg text-white text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.92</span>
+                  <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">2021 – 2023</span>
+                  <span className="shrink-0 navy-grad-bg text-white text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.00 / 5.00</span>
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-3 leading-snug">
                   Higher Secondary<br />Certificate (HSC)
@@ -84,7 +84,7 @@ export default function Education() {
                   <svg className="w-4 h-4 text-navy-500 dark:text-navy-300 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                   </svg>
-                  Nawab Habibullah Model School and College
+                  Gazipur Government Mohila College, Gazipur
                 </div>
                 <span className="navy-pill">Science Group</span>
               </div>
@@ -102,8 +102,8 @@ export default function Education() {
               </div>
               <div className="tl-left card-hover bg-white/95 dark:bg-slate-900/90 rounded-3xl border dark:border-white/8 border-black/7 shadow-sm shadow-slate-200/60 dark:shadow-none p-6 sm:p-8 md:p-9">
                 <div className="flex items-start justify-between gap-3 mb-4">
-                  <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">Completed 2022</span>
-                  <span className="shrink-0 dark:bg-navy-700/30 bg-navy-50 dark:border-navy-400/30 border-navy-200 border text-navy-500 dark:text-navy-300 text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.56</span>
+                  <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">2021</span>
+                  <span className="shrink-0 dark:bg-navy-700/30 bg-navy-50 dark:border-navy-400/30 border-navy-200 border text-navy-500 dark:text-navy-300 text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.90 / 5.00</span>
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-3 leading-snug">
                   Secondary School<br />Certificate (SSC)
@@ -112,7 +112,7 @@ export default function Education() {
                   <svg className="w-4 h-4 text-navy-400 dark:text-navy-300 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                   </svg>
-                  Nawab Habibullah Model School and College
+                  Harinal High School, Gazipur
                 </div>
                 <span className="navy-pill">Science Group</span>
               </div>

@@ -17,7 +17,7 @@ export default function About() {
             <div className="space-y-4 text-sm sm:text-[15px] dark:text-slate-400 text-slate-600 leading-relaxed max-w-2xl">
               <p>
                 Hi! I'm{' '}
-                <span className="navy-grad-text font-semibold">Rifa Nanjiba</span>, a passionate learner and aspiring software engineer currently pursuing my{' '}
+                <span className="navy-grad-text font-semibold">Rubina  Sultana Ratna</span>, a passionate learner and aspiring software engineer currently pursuing my{' '}
                 <span className="dark:text-slate-200 text-slate-800 font-semibold">BSc in Software Engineering at Daffodil International University (DIU)</span>.
               </p>
               <p>
@@ -46,8 +46,8 @@ export default function About() {
             <div className="grid sm:grid-cols-3 gap-5">
               {[
                 { n: '1', title: 'Foundation', desc: 'Core CS, DSA, OOP & Software Engineering fundamentals.' },
-                { n: '2', title: 'Focus',      desc: 'Responsive web interfaces, backend APIs & database systems.' },
-                { n: '3', title: 'Goal',       desc: 'Building scalable, impactful real-world software products.' },
+                { n: '2', title: 'Focus', desc: 'Responsive web interfaces, backend APIs & database systems.' },
+                { n: '3', title: 'Goal', desc: 'Building scalable, impactful real-world software products.' },
               ].map(step => (
                 <div key={step.n} className="flex items-start gap-3">
                   <div className="w-8 h-8 navy-grad-bg rounded-lg flex items-center justify-center shrink-0 text-white text-xs font-black">{step.n}</div>
