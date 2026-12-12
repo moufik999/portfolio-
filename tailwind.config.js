@@ -4,6 +4,8 @@ export default {
   darkMode: 'class',
   theme: {
     extend: {
+      // Extra opacity steps used in components (e.g. border-black/7, bg-white/8)
+      opacity: { 6: '0.06', 7: '0.07', 8: '0.08', 14: '0.14' },
       fontFamily: { sans: ['Inter', 'sans-serif'] },
       colors: {
         navy: {

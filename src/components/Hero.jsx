@@ -1,4 +1,4 @@
-import profileImg from '../assets/profile.png'
+import profileImg from '../assets/profile.jpg'
 
 const ITEMS = [
   'I am a Software Engineer & Problem Solver',
@@ -81,7 +81,7 @@ export default function Hero() {
             <div className="w-full h-full rounded-3xl profile-glow overflow-hidden border-2 dark:border-white/10 border-black/8 relative bg-slate-100 dark:bg-slate-800 block">
               <img
                 src={profileImg}
-                onError={(e) => { e.currentTarget.src = '/profile.png' }}
+                onError={(e) => { e.currentTarget.src = '/profile.jpg' }}
                 className="w-full h-full object-cover rounded-3xl block"
                 alt="Rubina Sultana Ratna"
                 loading="eager"
