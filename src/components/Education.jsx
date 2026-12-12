@@ -75,7 +75,6 @@ export default function Education() {
               <div className="tl-right card-hover bg-white/95 dark:bg-slate-900/90 rounded-3xl border dark:border-white/8 border-black/7 shadow-sm shadow-slate-200/60 dark:shadow-none p-6 sm:p-8 md:p-9">
                 <div className="flex items-start justify-between gap-3 mb-4">
                   <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">2021 – 2023</span>
-                  <span className="shrink-0 navy-grad-bg text-white text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.00 / 5.00</span>
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-3 leading-snug">
                   Higher Secondary<br />Certificate (HSC)
@@ -103,7 +102,6 @@ export default function Education() {
               <div className="tl-left card-hover bg-white/95 dark:bg-slate-900/90 rounded-3xl border dark:border-white/8 border-black/7 shadow-sm shadow-slate-200/60 dark:shadow-none p-6 sm:p-8 md:p-9">
                 <div className="flex items-start justify-between gap-3 mb-4">
                   <span className="inline-block dark:bg-white/10 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-bold px-3 py-1 rounded-full">2021</span>
-                  <span className="shrink-0 dark:bg-navy-700/30 bg-navy-50 dark:border-navy-400/30 border-navy-200 border text-navy-500 dark:text-navy-300 text-sm font-black px-3.5 py-1.5 rounded-xl">GPA 4.90 / 5.00</span>
                 </div>
                 <h3 className="text-lg sm:text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-3 leading-snug">
                   Secondary School<br />Certificate (SSC)
