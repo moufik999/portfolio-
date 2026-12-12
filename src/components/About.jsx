@@ -17,7 +17,7 @@ export default function About() {
             <div className="space-y-4 text-sm sm:text-[15px] dark:text-slate-400 text-slate-600 leading-relaxed max-w-2xl">
               <p>
                 Hi! I'm{' '}
-                <span className="navy-grad-text font-semibold">Rubina  Sultana Ratna</span>, a passionate learner and aspiring software engineer currently pursuing my{' '}
+                <span className="navy-grad-text font-semibold">Rubina Sultana Ratna</span>, a passionate learner and aspiring software engineer currently pursuing my{' '}
                 <span className="dark:text-slate-200 text-slate-800 font-semibold">BSc in Software Engineering at Daffodil International University (DIU)</span>.
               </p>
               <p>
