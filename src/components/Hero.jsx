@@ -52,7 +52,7 @@ export default function Hero() {
 
           <div className="flex flex-wrap justify-center md:justify-start gap-4 pt-1">
             <a
-              href="https://github.com/nanjiba566"
+              href="https://github.com/rubina388"
               target="_blank"
               rel="noopener"
               className="btn-navy px-7 py-3.5 rounded-xl font-semibold text-base flex items-center gap-2.5"
