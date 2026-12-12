@@ -1,10 +1,10 @@
 import profileImg from '../assets/profile.jpg'
 
 const ITEMS = [
-  'I am a Software Engineer & Problem Solver',
-  'BSc in Software Engineering @ DIU',
-  'Building Clean & Responsive Web Interfaces',
-  'Passionate About Algorithms & Modern Tech',
+  'Software Engineering Student @ DIU',
+  'Passionate About Creating Impactful Solutions',
+  'Creative, Team-Driven Problem Solver',
+  'Energetic & Hardworking',
 ]
 
 function MarqueeGroup({ prefix }) {
@@ -39,7 +39,7 @@ export default function Hero() {
               Hello, I'm
             </span>
             <span className="block text-3xl sm:text-4xl md:text-[34px] lg:text-5xl xl:text-[58px] font-extrabold leading-[1.08] md:whitespace-nowrap navy-grad-text">
-              Rubina Sultana Ratna
+              Sahanaj Aman Ritu
             </span>
           </h1>
 
@@ -52,7 +52,7 @@ export default function Hero() {
 
           <div className="flex flex-wrap justify-center md:justify-start gap-4 pt-1">
             <a
-              href="https://github.com/rubina388"
+              href="https://github.com/ritu334"
               target="_blank"
               rel="noopener"
               className="btn-navy px-7 py-3.5 rounded-xl font-semibold text-base flex items-center gap-2.5"
@@ -83,7 +83,7 @@ export default function Hero() {
                 src={profileImg}
                 onError={(e) => { e.currentTarget.src = '/profile.jpg' }}
                 className="w-full h-full object-cover rounded-3xl block"
-                alt="Rubina Sultana Ratna"
+                alt="Sahanaj Aman Ritu"
                 loading="eager"
                 decoding="async"
               />

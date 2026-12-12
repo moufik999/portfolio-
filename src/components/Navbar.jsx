@@ -3,10 +3,8 @@ import { useEffect, useState } from 'react'
 const LINKS = [
   { href: '#home',      label: 'Home',      id: 'home'      },
   { href: '#about',     label: 'About',     id: 'about'     },
-  { href: '#skills',    label: 'Skills',    id: 'skills'    },
-  { href: '#projects',  label: 'Projects',  id: 'projects'  },
+  { href: '#interests', label: 'Interests', id: 'interests' },
   { href: '#education', label: 'Education', id: 'education' },
-  { href: '#certificates', label: 'Certificates', id: 'certificates' },
   { href: '#contact',   label: 'Contact',   id: 'contact'   },
 ]
 
@@ -30,7 +28,7 @@ export default function Navbar({ dark, setDark }) {
         <nav className="rounded-2xl bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl shadow-lg shadow-slate-200/60 dark:shadow-black/30 px-5 flex items-center justify-between gap-4" style={{ height: 58 }}>
 
           <a href="#home" className="shrink-0 text-2xl font-extrabold dark:text-white text-slate-900 tracking-tight">
-            Rubina<span className="text-navy-600 dark:text-navy-300">.</span>
+            Ritu<span className="text-navy-600 dark:text-navy-300">.</span>
           </a>
 
           <ul className="hidden md:flex items-center gap-0.5 text-sm lg:text-[15px] font-medium">
