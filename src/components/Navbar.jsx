@@ -6,6 +6,7 @@ const LINKS = [
   { href: '#skills',    label: 'Skills',    id: 'skills'    },
   { href: '#projects',  label: 'Projects',  id: 'projects'  },
   { href: '#education', label: 'Education', id: 'education' },
+  { href: '#certificates', label: 'Certificates', id: 'certificates' },
   { href: '#contact',   label: 'Contact',   id: 'contact'   },
 ]
 
@@ -32,13 +33,13 @@ export default function Navbar({ dark, setDark }) {
             Rubina<span className="text-navy-600 dark:text-navy-300">.</span>
           </a>
 
-          <ul className="hidden md:flex items-center gap-0.5 text-[15px] font-medium">
+          <ul className="hidden md:flex items-center gap-0.5 text-sm lg:text-[15px] font-medium">
             {LINKS.map(l => (
               <li key={l.id}>
                 <a
                   href={l.href}
                   onClick={() => setActive(l.id)}
-                  className={`nav-pill px-3 py-1.5 dark:text-slate-300 text-slate-600 hover:text-navy-600 dark:hover:text-navy-300 transition-colors ${active === l.id ? 'active' : ''}`}
+                  className={`nav-pill px-2 lg:px-3 py-1.5 dark:text-slate-300 text-slate-600 hover:text-navy-600 dark:hover:text-navy-300 transition-colors ${active === l.id ? 'active' : ''}`}
                 >
                   {l.label}
                 </a>
